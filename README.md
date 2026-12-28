@@ -8,5 +8,5 @@
   * And many more...
   
   And this has been a pretty consistent trend - but it is not always true. For example Austria Hungary has not risen since its fall from WWI. Same with the Ottomans. So in this website, I'd like to research how strong this trend is and answer the question - 
-  ## Does a nation's fall lead to its rise?
+  ### Does a nation's fall lead to its rise?
 <sub>Written in HTML, CSS and Javascript and it is published under the GNU GPL License V3.0 - so it is open source and anyone can use it! Please enjoy! </sub>
