@@ -1,16 +1,36 @@
 <!DOCTYPE html>
 <html>
+
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Must a Country Fall to Rise? - Slide 1</title>
     <link rel="stylesheet" href="style.css">
   </head>
-  <body style="background-color: blue">
-    <div class="slide1_1">
-      <h1>Introduction</h1>
-      <p>Must a country fall to rise?</p>
-    </div>
+
+  <body id="slide1body">
+    <div id="slide1_1">
+      <div class="sticky">
+        <h1>Introduction</h1>
+        <h3>Must a country fall to rise?</h3>
+      </div>
+
+      <p>Nations have fallen many times since Human Civilisation started. However, it has also noticed something - the nations that fall the hardest sometimes rise and become the greatest superpowers in this history. But how? In this interactive Case Study, we will study just this trend.</p>
+
+      <p>Before we get started, let me ask you something - do you think that for a nation to become a superpower, it needs to fall?</p>
+
+      <div>
+
+        <button id="ye" onclick="vote('yes')">Yes</button>
+        <button id="no" onclick="vote('no')">No</button>
+
+      </div>
+
+      <p></p>
+      
+      <button id="redoButton" onclick="redo()" hidden>Redo your choice</button>
+
+    </div>  
     <script src="script.js"></script>
   </body>
 </html>
