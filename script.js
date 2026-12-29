@@ -9,7 +9,9 @@ function vote(answer) {
     selectedButton.disabled = true
     otherButton.hidden = true
     document.getElementById("redoButton").hidden = false
+    localStorage.setItem("countryRiseVote", answer)
     console.log(answer)
+
 }
 
 function redo() {
