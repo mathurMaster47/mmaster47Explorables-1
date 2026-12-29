@@ -13,4 +13,4 @@ To see the website, click this hyperlink -> https://mathurmaster47.github.io/mma
 <sub>Written in HTML, CSS and Javascript and it is published under the GNU GPL License V3.0 - so it is open source and anyone can use it! Please enjoy! </sub>
 
 Credits:
-[https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Multiple_national_flags%2C_30_June_2011.jpg/1920px-Multiple_national_flags%2C_30_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190925215633](Wikimedia for Hero Image)
+[Hero Image](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Multiple_national_flags%2C_30_June_2011.jpg/1920px-Multiple_national_flags%2C_30_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190925215633)
