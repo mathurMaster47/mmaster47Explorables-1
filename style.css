@@ -1,5 +1,6 @@
 body, html {
     height: 100%;
+    margin: 0
 }
 
 .hero-image {
@@ -29,6 +30,6 @@ body, html {
   background-position: left top;
   background-repeat: repeat;
   padding: 20px;
-  width: 1440px;
+  width: 60vw;
   height: 200px;
 }
