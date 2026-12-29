@@ -58,12 +58,12 @@ body, html {
   position: absolute;
   opacity: 0;
   top: 0;
-  right: -20px;
+  right: -40px;
   transition: 0.5s;
 }
 
 #button1:hover span {
-  padding-right: 25px;
+  padding-right: 60px;
 }
 
 #button1:hover span:after {
