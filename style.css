@@ -23,6 +23,22 @@ body, html {
   font-size: 3vw;
 }
 
+#slide1_1 {
+  width: 100%;
+  text-align: center;
+  position: relative;
+  color: #081945;
+  font-size: 3vw;
+}
+
+#slide1_2 {
+  background-color: #15378c;
+}
+
+#slide1body {
+  background-color: beige;
+}
+
 #button1 {
   padding: 15px 25px;
   font-size: 56px;
@@ -71,3 +87,56 @@ body, html {
   right: 0;
 }
 
+.sticky {
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 10px 16px;
+  background: white;
+  width: 100%;
+}
+
+#slide1_1 > div:last-of-type {
+  display: flex;
+  gap: 12px;
+}
+
+#ye {
+  box-sizing: border-box;
+  flex: 1;
+  outline: none;
+  color: #fff;
+  background-color: darkgreen;
+  border: none;
+  border-radius: 15px;
+  height: 7vw;
+  width: 50%;
+  font-size: 100%;
+}
+
+#no {
+  box-sizing: border-box;
+  flex: 1;
+  outline: none;
+  color: #fff;
+  background-color: red;
+  border: none;
+  border-radius: 15px;
+  height: 7vw;
+  width: 50%;
+  font-size: 100%;
+}
+
+#redoButton {
+  box-sizing: border-box;
+  flex: 1;
+  outline: none;
+  color: #fff;
+  background-color: coral;
+  border: none;
+  border-radius: 15px;
+  height: 7vw;
+  width: 50%;
+  font-size: 100%;
+}
