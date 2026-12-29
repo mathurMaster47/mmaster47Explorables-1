@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Must a Country Fall to Rise? - Slide 1</title>
+    <title>Must a Country Fall to Rise? - Slide 2</title>
     <link rel="stylesheet" href="style.css">
   </head>
 
@@ -15,13 +15,47 @@
         <h3>Must a country fall to rise?</h3>
       </div>
 
-      <p>Before The United States of America became the hulk it is today, it was once a British Colony. However, when the Americans got irritated of America's rule, they got their independence. However, there were many hardships: here are those in a timeline!</p>
+      <p>Explore key turning points in the rise of the United States. Select a point on the timeline to learn what happened!</p>
 
+      <sub>Scroll through the timeline if your screen is not bug enough.</sub>
+
+      <ol class="timeline" aria-label="United States history timeline">
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1776: Independence" aria-pressed="false" aria-controls="timeline-details" data-title="Independence" data-date="1776–1783" data-details="The Declaration of Independence was adopted on July 4, 1776. The Revolutionary War continued until the Treaty of Paris in 1783, when Britain recognized the United States as an independent nation.">1776</button><span class="timeline-label">Independence</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1787: The Constitution" aria-pressed="false" aria-controls="timeline-details" data-title="The Constitution" data-date="1787–1789" data-details="The Constitution was written in 1787 and took effect in 1789. It established the framework of the federal government that continues to shape the country.">1787</button><span class="timeline-label">The Constitution</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1803: Louisiana Purchase" aria-pressed="false" aria-controls="timeline-details" data-title="Louisiana Purchase" data-date="1803" data-details="The United States bought the Louisiana Territory from France, roughly doubling the country's area and opening vast lands for westward expansion.">1803</button><span class="timeline-label">Louisiana Purchase</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1861: Civil War" aria-pressed="false" aria-controls="timeline-details" data-title="Civil War" data-date="1861–1865" data-details="The Civil War was fought between the Union and the Confederacy over secession and slavery. The Union victory preserved the country, and the 13th Amendment abolished slavery.">1861</button><span class="timeline-label">Civil War</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1865: Lincoln assassinated" aria-pressed="false" aria-controls="timeline-details" data-title="Abraham Lincoln assassinated" data-date="1865" data-details="President Abraham Lincoln was shot on April 14, 1865, and died the next morning, just days after the Confederacy's surrender and as Reconstruction began.">1865</button><span class="timeline-label">Lincoln assassinated</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1869: Transcontinental Railroad" aria-pressed="false" aria-controls="timeline-details" data-title="Transcontinental Railroad" data-date="1869" data-details="The first transcontinental railroad was completed, connecting the country's eastern rail network to the Pacific Coast and accelerating travel, trade, and migration.">1869</button><span class="timeline-label">Transcontinental Railroad</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1917: United States enters World War I" aria-pressed="false" aria-controls="timeline-details" data-title="United States enters World War I" data-date="1917" data-details="The United States entered World War I in 1917. Its troops and resources helped the Allied powers, and the war increased America's influence in international affairs.">1917</button><span class="timeline-label">Enters World War I</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1929: Great Depression" aria-pressed="false" aria-controls="timeline-details" data-title="Great Depression" data-date="1929–late 1930s" data-details="The 1929 stock market crash was followed by a severe economic depression, widespread unemployment, and major changes to the role of the federal government.">1929</button><span class="timeline-label">Great Depression</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1945: United States emerges as a superpower" aria-pressed="false" aria-controls="timeline-details" data-title="The United States emerges as a superpower" data-date="1945" data-details="After World War II, the United States emerged with enormous economic and military influence. Alongside the Soviet Union, it became one of the world's two superpowers.">1945</button><span class="timeline-label">Becomes a superpower</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1963: JFK assassinated" aria-pressed="false" aria-controls="timeline-details" data-title="John F. Kennedy assassinated" data-date="1963" data-details="President John F. Kennedy was assassinated in Dallas, Texas, on November 22, 1963. Vice President Lyndon B. Johnson was sworn in as president later that day.">1963</button><span class="timeline-label">JFK assassinated</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1969: Moon landing" aria-pressed="false" aria-controls="timeline-details" data-title="Moon landing" data-date="1969" data-details="Apollo 11 landed on the Moon, and Neil Armstrong and Buzz Aldrin became the first people to walk on its surface. The achievement showcased U.S. scientific and technological capacity.">1969</button><span class="timeline-label">Moon landing</span></li>
+        <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1990s: Dot-com revolution" aria-pressed="false" aria-controls="timeline-details" data-title="The dot-com revolution" data-date="1990s–early 2000s" data-details="The rapid growth of the internet brought a boom in technology companies and investment, especially in the late 1990s. The bubble burst around 2000, but the internet continued to transform business and everyday life.">1990s</button><span class="timeline-label">Dot-com revolution</span></li>
+      </ol>
+
+      <section id="timeline-details" class="timeline-details" aria-live="polite" aria-atomic="true">
+        <p>Select a timeline point to see what happened.</p>
+      </section>
     </div>
 
     <button onclick="window.location.href='slide_two.html'" style="height: 10vw; width: 100%; border-radius: 10px; background-color: #1f47ad; font-size: 200%; color: white">Next -> </button>
 
     <script src="script.js"></script>
+    <script>
+      document.querySelectorAll(".timeline-event").forEach((event) => {
+        event.addEventListener("click", () => {
+          document.querySelectorAll(".timeline-event").forEach((item) => {
+            item.setAttribute("aria-pressed", "false");
+          });
+          event.setAttribute("aria-pressed", "true");
+          const details = document.getElementById("timeline-details");
+          details.innerHTML =
+            `<h2>${event.dataset.title}</h2><p><strong>${event.dataset.date}</strong></p><p>${event.dataset.details}</p>`;
+          details.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
+    </script>
   
   </body>
 
