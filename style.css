@@ -95,6 +95,17 @@ body, html {
   padding: 10px 16px;
   background: white;
   width: 100%;
+  font-size: 16px;
+}
+
+.sticky h1 {
+  margin: 0 0 6px;
+  font-size: 1.6em;
+}
+
+.sticky h3 {
+  margin: 0;
+  font-size: 1em;
 }
 
 #slide1_1 > div:last-of-type {
