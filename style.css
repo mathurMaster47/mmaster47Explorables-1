@@ -4,9 +4,8 @@ body, html {
 }
 
 .hero-image {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDO1B-tL4YvRrrdd_fqUU9cnPQZDD3aELEm6mST0TImw&s=10");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Multiple_national_flags%2C_30_June_2011.jpg/1920px-Multiple_national_flags%2C_30_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190925215633");
   height: 100%;
-
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
