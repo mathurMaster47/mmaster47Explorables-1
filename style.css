@@ -28,7 +28,7 @@ body, html {
   text-align: center;
   position: relative;
   color: #081945;
-  font-size: 3vw;
+  font-size: 1.25rem;
 }
 
 #slide1_2 {
@@ -95,12 +95,12 @@ body, html {
   padding: 10px 16px;
   background: white;
   width: 100%;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .sticky h1 {
   margin: 0 0 6px;
-  font-size: 1.6em;
+  font-size: 1.8em;
 }
 
 .sticky h3 {
