@@ -6,6 +6,7 @@ function vote(answer) {
 
     selectedButton.textContent = `You Selected ${answer === "yes" ? "Yes" : "No"}`
     selectedButton.style.backgroundColor = answer === "yes" ? "darkgreen" : "red"
+    selectedButton.disabled = true
     otherButton.hidden = true
     document.getElementById("redoButton").hidden = false
     console.log(answer)
