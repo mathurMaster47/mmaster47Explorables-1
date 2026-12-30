@@ -9,15 +9,22 @@
   </head>
 
   <body id="slide1body">
+    <button class="back-button" type="button" onclick="window.location.href='slide_one.html'">← Back</button>
     <div id="slide1_1">
       <div class="sticky">
         <h1>A few examples</h1>
         <h3>Must a country fall to rise?</h3>
       </div>
 
-      <p>Explore key turning points in the rise of the United States. Select a point on the timeline to learn what happened!</p>
+      <p>The USSR was a great superpower nation which was also the first communist nation in this world. It was created after the Russian Revolution(s) and was pretty big. It was a big dictatorship and was militarily strong - at one point even having more nukes than the United States of America! However, it was dissolved due to varius reaons (including rising oil prices).</p>
 
-      <sub>Scroll through the timeline if your screen is not big enough.</sub>
+      <p>However, that is not the point. The point is that it had risen from the Kingdom of Russia - a country that had not progressed a lot and was behind all the other nations around it in mostly everything - especially technology. In Britain, the Industrial Revolution started cerca 1760, while in Russia, it <em> mostly</em> roughly started in the late 1920's - when the USSR was in power. Furthermore, the citizens did not have good living conditions and were annoyed by the Tsar and his wrong decisions - like going to war with Japan ... and losing terrifically.</p>
+
+      <p>What I'm basically trying to covey is that The Russian Empire was not in a good state. And then the Russians, fusterated by their quality of life, and their Tsar, decided to overthrow the monarchy - setting up a provisional government before making Vlandamir Lenin in charge and Starting the Soviet Union.</p>
+
+      <p>And since The Soviet Union was put in place, Russia became one of the most powerful states of the 20th century (1900s). Tjis example is of Russia nicely demonstrates my thesis that a nation must fall to become the next super-power.</p>
+
+      <!-- <sub>Scroll through the timeline if your screen is not big enough.</sub>
 
       <ol class="timeline" aria-label="United States history timeline">
         <li class="timeline-item"><button class="timeline-event" type="button" aria-label="1776: Independence" aria-pressed="false" aria-controls="timeline-details" data-title="Independence" data-date="1776–1783" data-details="The Declaration of Independence was adopted on July 4, 1776. The Revolutionary War continued until the Treaty of Paris in 1783, when Britain recognized the United States as an independent nation.">1776</button><span class="timeline-label">Independence</span></li>
@@ -37,25 +44,11 @@
       <section id="timeline-details" class="timeline-details" aria-live="polite" aria-atomic="true">
         <p>Select a timeline point to see what happened.</p>
       </section>
-    </div>
+    </div> -->
 
     <button onclick="window.location.href='slide_two.html'" style="height: 10vw; width: 100%; border-radius: 10px; background-color: #1f47ad; font-size: 200%; color: white">Next -> </button>
 
     <script src="script.js"></script>
-    <script>
-      document.querySelectorAll(".timeline-event").forEach((event) => {
-        event.addEventListener("click", () => {
-          document.querySelectorAll(".timeline-event").forEach((item) => {
-            item.setAttribute("aria-pressed", "false");
-          });
-          event.setAttribute("aria-pressed", "true");
-          const details = document.getElementById("timeline-details");
-          details.innerHTML =
-            `<h2>${event.dataset.title}</h2><p><strong>${event.dataset.date}</strong></p><p>${event.dataset.details}</p>`;
-          details.scrollIntoView({ behavior: "smooth", block: "center" });
-        });
-      });
-    </script>
   
   </body>
 
