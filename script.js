@@ -18,3 +18,16 @@ function redo() {
     location.reload()
     console.log("Redo")
 }
+
+document.querySelectorAll(".timeline-event").forEach((event) => {
+    event.addEventListener("click", () => {
+        document.querySelectorAll(".timeline-event").forEach((item) => {
+            item.setAttribute("aria-pressed", "false")
+        })
+        event.setAttribute("aria-pressed", "true")
+        const details = document.getElementById("timeline-details")
+        details.innerHTML =
+            `<h2>${event.dataset.title}</h2><p><strong>${event.dataset.date}</strong></p><p>${event.dataset.details}</p>`
+        details.scrollIntoView({ behavior: "smooth", block: "center" })
+    })
+})
