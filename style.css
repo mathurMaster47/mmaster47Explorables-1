@@ -3,6 +3,25 @@
       margin: 0
   }
 
+  .back-button {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 20;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #1f47ad;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  .back-button:hover,
+  .back-button:focus-visible {
+    background: #15378c;
+  }
+
   .hero-image {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Multiple_national_flags%2C_30_June_2011.jpg/1920px-Multiple_national_flags%2C_30_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190925215633");
     height: 100%;
