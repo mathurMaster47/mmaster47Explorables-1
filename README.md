@@ -3,11 +3,10 @@
 History has seen many nations fall - but it has also noticed something else ... the weakest nations that fall become the strongest superpowers that define the next era. And there are several examples to this: 
   
   * Russia before the USSR and after the USSR
-  * The United States before the Civil War and after the Civil War
   * China before and after communism
   * And many more...
   
-  And this has been a pretty consistent trend - but it is not always true. For example Austria-Hungary has not risen since its fall from WWI. Same with the Ottomans. So in this website, I'd like to research how strong this trend is and answer the question - 
+  And this has been a pretty consistent trend - but it is not always true. For example Japan didn't fall before rising. The ottomans, though not mentioned in this website, do not rise into power after their fall.. So in this website, I'd like to research how strong this trend is and answer the question - 
   ### Does a nation's fall lead to its rise?
 To see the website, click this hyperlink -> https://mathurmaster47.github.io/mmaster47Explorables-1/
 <sub>Written in HTML, CSS and JavaScript and it is published under the GNU GPL License V3.0 - so it is open source and anyone can use it! Please enjoy! </sub>
